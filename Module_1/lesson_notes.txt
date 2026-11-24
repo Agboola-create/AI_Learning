@@ -1,2 +1,3 @@
 Introduction to AI Engineering
 Learning PowerShell CLI
+Git helps developers track changes and manage project versions.
