@@ -1,3 +1,4 @@
 Introduction to AI Engineering
 Learning PowerShell CLI
 Git helps developers track changes and manage project versions.
+Git branches allow developers to work on independent lines of development.
