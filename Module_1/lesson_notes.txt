@@ -2,3 +2,4 @@ Introduction to AI Engineering
 Learning PowerShell CLI
 Git helps developers track changes and manage project versions.
 Git branches allow developers to develop new features and work on separate tasks without affecting the main codebase.
+Git fetch retrieves updates from a remote repository without automatically integrating them into the current branch.
